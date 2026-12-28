@@ -1,0 +1,112 @@
+{"Time":"2026-12-28T20:54:04.0212418+08:00","Action":"start","Package":"briar"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestPublicParsePrefix"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicParsePrefix","Output":"=== RUN   TestPublicParsePrefix\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicParsePrefix","Output":"--- PASS: TestPublicParsePrefix (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestPublicParsePrefix","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestPublicParsePrefixRejects"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicParsePrefixRejects","Output":"=== RUN   TestPublicParsePrefixRejects\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicParsePrefixRejects","Output":"--- PASS: TestPublicParsePrefixRejects (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestPublicParsePrefixRejects","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestPublicPrefixBasics"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicPrefixBasics","Output":"=== RUN   TestPublicPrefixBasics\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicPrefixBasics","Output":"--- PASS: TestPublicPrefixBasics (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestPublicPrefixBasics","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestPublicLookupLongestPrefixMatch"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicLookupLongestPrefixMatch","Output":"=== RUN   TestPublicLookupLongestPrefixMatch\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicLookupLongestPrefixMatch","Output":"--- PASS: TestPublicLookupLongestPrefixMatch (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestPublicLookupLongestPrefixMatch","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestPublicNoMatch"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicNoMatch","Output":"=== RUN   TestPublicNoMatch\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicNoMatch","Output":"--- PASS: TestPublicNoMatch (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestPublicNoMatch","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestPublicSetDeleteAndGeneration"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicSetDeleteAndGeneration","Output":"=== RUN   TestPublicSetDeleteAndGeneration\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicSetDeleteAndGeneration","Output":"--- PASS: TestPublicSetDeleteAndGeneration (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestPublicSetDeleteAndGeneration","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestPublicApplyOrderAndGeneration"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicApplyOrderAndGeneration","Output":"=== RUN   TestPublicApplyOrderAndGeneration\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicApplyOrderAndGeneration","Output":"--- PASS: TestPublicApplyOrderAndGeneration (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestPublicApplyOrderAndGeneration","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestPublicApplyIsAtomic"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicApplyIsAtomic","Output":"=== RUN   TestPublicApplyIsAtomic\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicApplyIsAtomic","Output":"--- PASS: TestPublicApplyIsAtomic (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestPublicApplyIsAtomic","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestPublicDeleteRevivesShorterRoute"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicDeleteRevivesShorterRoute","Output":"=== RUN   TestPublicDeleteRevivesShorterRoute\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicDeleteRevivesShorterRoute","Output":"--- PASS: TestPublicDeleteRevivesShorterRoute (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestPublicDeleteRevivesShorterRoute","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestPublicNonCanonicalPrefixStruct"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicNonCanonicalPrefixStruct","Output":"=== RUN   TestPublicNonCanonicalPrefixStruct\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicNonCanonicalPrefixStruct","Output":"--- PASS: TestPublicNonCanonicalPrefixStruct (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestPublicNonCanonicalPrefixStruct","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestPublicNestedPrefixes"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicNestedPrefixes","Output":"=== RUN   TestPublicNestedPrefixes\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestPublicNestedPrefixes","Output":"--- PASS: TestPublicNestedPrefixes (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestPublicNestedPrefixes","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestHiddenParsePrefixOracle"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestHiddenParsePrefixOracle","Output":"=== RUN   TestHiddenParsePrefixOracle\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestHiddenParsePrefixOracle","Output":"--- PASS: TestHiddenParsePrefixOracle (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestHiddenParsePrefixOracle","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestHiddenPrefixMethodsBoundary"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestHiddenPrefixMethodsBoundary","Output":"=== RUN   TestHiddenPrefixMethodsBoundary\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestHiddenPrefixMethodsBoundary","Output":"--- PASS: TestHiddenPrefixMethodsBoundary (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestHiddenPrefixMethodsBoundary","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestHiddenApplySemanticsOracle"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestHiddenApplySemanticsOracle","Output":"=== RUN   TestHiddenApplySemanticsOracle\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestHiddenApplySemanticsOracle","Output":"--- PASS: TestHiddenApplySemanticsOracle (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"pass","Package":"briar","Test":"TestHiddenApplySemanticsOracle","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"run","Package":"briar","Test":"TestHiddenApplyAtomicityOracle"}
+{"Time":"2026-12-28T20:54:04.6649135+08:00","Action":"output","Package":"briar","Test":"TestHiddenApplyAtomicityOracle","Output":"=== RUN   TestHiddenApplyAtomicityOracle\n"}
+{"Time":"2026-12-28T20:54:04.6669737+08:00","Action":"output","Package":"briar","Test":"TestHiddenApplyAtomicityOracle","Output":"--- PASS: TestHiddenApplyAtomicityOracle (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.6669737+08:00","Action":"pass","Package":"briar","Test":"TestHiddenApplyAtomicityOracle","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.6669737+08:00","Action":"run","Package":"briar","Test":"TestHiddenLookupDifferentialOracle"}
+{"Time":"2026-12-28T20:54:04.6669737+08:00","Action":"output","Package":"briar","Test":"TestHiddenLookupDifferentialOracle","Output":"=== RUN   TestHiddenLookupDifferentialOracle\n"}
+{"Time":"2026-12-28T20:54:04.6917255+08:00","Action":"output","Package":"briar","Test":"TestHiddenLookupDifferentialOracle","Output":"--- PASS: TestHiddenLookupDifferentialOracle (0.02s)\n"}
+{"Time":"2026-12-28T20:54:04.6917255+08:00","Action":"pass","Package":"briar","Test":"TestHiddenLookupDifferentialOracle","Elapsed":0.02}
+{"Time":"2026-12-28T20:54:04.6917255+08:00","Action":"run","Package":"briar","Test":"TestHiddenChurnDifferentialOracle"}
+{"Time":"2026-12-28T20:54:04.6917255+08:00","Action":"output","Package":"briar","Test":"TestHiddenChurnDifferentialOracle","Output":"=== RUN   TestHiddenChurnDifferentialOracle\n"}
+{"Time":"2026-12-28T20:54:04.705204+08:00","Action":"output","Package":"briar","Test":"TestHiddenChurnDifferentialOracle","Output":"--- PASS: TestHiddenChurnDifferentialOracle (0.01s)\n"}
+{"Time":"2026-12-28T20:54:04.7053252+08:00","Action":"pass","Package":"briar","Test":"TestHiddenChurnDifferentialOracle","Elapsed":0.01}
+{"Time":"2026-12-28T20:54:04.7053252+08:00","Action":"run","Package":"briar","Test":"TestHiddenAllPrefixLengthsOracle"}
+{"Time":"2026-12-28T20:54:04.7053252+08:00","Action":"output","Package":"briar","Test":"TestHiddenAllPrefixLengthsOracle","Output":"=== RUN   TestHiddenAllPrefixLengthsOracle\n"}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"output","Package":"briar","Test":"TestHiddenAllPrefixLengthsOracle","Output":"--- PASS: TestHiddenAllPrefixLengthsOracle (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"pass","Package":"briar","Test":"TestHiddenAllPrefixLengthsOracle","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"run","Package":"briar","Test":"TestHiddenApplyNoAliasing"}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"output","Package":"briar","Test":"TestHiddenApplyNoAliasing","Output":"=== RUN   TestHiddenApplyNoAliasing\n"}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"output","Package":"briar","Test":"TestHiddenApplyNoAliasing","Output":"--- PASS: TestHiddenApplyNoAliasing (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"pass","Package":"briar","Test":"TestHiddenApplyNoAliasing","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"run","Package":"briar","Test":"TestHiddenFuzzSeedCorpus"}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"output","Package":"briar","Test":"TestHiddenFuzzSeedCorpus","Output":"=== RUN   TestHiddenFuzzSeedCorpus\n"}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"output","Package":"briar","Test":"TestHiddenFuzzSeedCorpus","Output":"--- PASS: TestHiddenFuzzSeedCorpus (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"pass","Package":"briar","Test":"TestHiddenFuzzSeedCorpus","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"run","Package":"briar","Test":"FuzzHiddenApplyLookup"}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup","Output":"=== RUN   FuzzHiddenApplyLookup\n"}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"run","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#0"}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#0","Output":"=== RUN   FuzzHiddenApplyLookup/seed#0\n"}
+{"Time":"2026-12-28T20:54:04.7085005+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#0","Output":"--- PASS: FuzzHiddenApplyLookup/seed#0 (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.7090049+08:00","Action":"pass","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#0","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.7090105+08:00","Action":"run","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#1"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#1","Output":"=== RUN   FuzzHiddenApplyLookup/seed#1\n"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#1","Output":"--- PASS: FuzzHiddenApplyLookup/seed#1 (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"pass","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#1","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"run","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#2"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#2","Output":"=== RUN   FuzzHiddenApplyLookup/seed#2\n"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#2","Output":"--- PASS: FuzzHiddenApplyLookup/seed#2 (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"pass","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#2","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"run","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#3"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#3","Output":"=== RUN   FuzzHiddenApplyLookup/seed#3\n"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#3","Output":"--- PASS: FuzzHiddenApplyLookup/seed#3 (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"pass","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#3","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"run","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#4"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#4","Output":"=== RUN   FuzzHiddenApplyLookup/seed#4\n"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#4","Output":"--- PASS: FuzzHiddenApplyLookup/seed#4 (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"pass","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#4","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"run","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#5"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#5","Output":"=== RUN   FuzzHiddenApplyLookup/seed#5\n"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#5","Output":"--- PASS: FuzzHiddenApplyLookup/seed#5 (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"pass","Package":"briar","Test":"FuzzHiddenApplyLookup/seed#5","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"output","Package":"briar","Test":"FuzzHiddenApplyLookup","Output":"--- PASS: FuzzHiddenApplyLookup (0.00s)\n"}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"pass","Package":"briar","Test":"FuzzHiddenApplyLookup","Elapsed":0}
+{"Time":"2026-12-28T20:54:04.7090158+08:00","Action":"output","Package":"briar","Output":"PASS\n"}
+{"Time":"2026-12-28T20:54:04.7100471+08:00","Action":"output","Package":"briar","Output":"ok  \tbriar\t0.688s\n"}
+{"Time":"2026-12-28T20:54:04.7100471+08:00","Action":"pass","Package":"briar","Elapsed":0.689}

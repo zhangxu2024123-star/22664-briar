@@ -1,0 +1,15 @@
+{
+    "order":  22664,
+    "schema":  1,
+    "note":  "SHA-256 of frozen verifier inputs; verify.py validates these when this file is present.",
+    "files":  {
+                  "baseline/fib.go":  "4cc993a0480183b1b7dc2dcacfddbb8321243217ee19b40d581aba37f5a555ba",
+                  "baseline/prefix.go":  "b0c23c7f4741b5a525c19e0d77afffa25b4b8d6becf2da7e797e02091a32d68f",
+                  "baseline/go.mod":  "a7c3baf8deca525ba9c5185cd239be9078c31677e684c0d96c85df7ffc0ab94e",
+                  "public_test.go":  "1def74c7aee4c5cc46bee144e72d7d6056b0dce1a3af98b4c421415540c4af7c",
+                  "public_bench_main.go":  "eb4c7b15e5c9894a2767c47477f96254f28eb87853654b635484e34d471dc30e",
+                  "tests/hidden_test.go":  "1f6870af0cb1092f76e6b0ec538e861efa48ac6ee5615b7e1275fea53779f088",
+                  "bench/main.go":  "4f6fd0c16db3785ea5e08a3c2f287a42e8280ec378e894e4f1d1435d46b11b25",
+                  "verify.py":  "c185e0ca83f1e421da20c9d9771f301dd14b26a1cff059715d299a69b5795a4d"
+              }
+}

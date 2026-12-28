@@ -1,0 +1,2 @@
+{"workload":"lookup","ns":6473600,"digest":"e7c9f47107c4cd35","seed":2026122803,"reps":2,"queries":98304,"lookup_alloc_bytes":0}
+{"workload":"churn","ns":7342900,"digest":"85338ca81af4315d","seed":2026122803,"reps":2,"queries":163840,"lookup_alloc_bytes":0}

@@ -1,0 +1,9 @@
+﻿order 22664 briar verification: FAIL
+  tests=PASS (21 passed, 0 failed)  scope=PASS  static=PASS  digest=PASS  alloc=PASS
+  lookup     speedup median=   1.22x min-round=   0.83x threshold=12.0x alloc=0.00B/lookup -> FAIL
+  churn      speedup median=   1.15x min-round=   0.51x threshold=8.0x alloc=0.00B/lookup -> FAIL
+  aggregate geomean=1.18x (threshold 10.0x)
+  blocking failures:
+    - performance gates failed: lookup speedup 1.22x < 12.0x (or worst round below 7.2x); churn speedup 1.15x < 8.0x (or worst round below 4.8x); aggregate geomean 1.18x < 10.0x
+  report: C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\22664\evidence\starter_verify.json
+

@@ -1,0 +1,320 @@
+{
+  "_baseline_warmup_ok": true,
+  "baseline_build_exit": 0,
+  "benchmark": {
+    "aggregate_speedup": 53.821,
+    "aggregate_threshold": 10.0,
+    "allocation": {
+      "churn": {
+        "budget_bytes_per_lookup": 16.0,
+        "max_observed_bytes_per_lookup": 0.0,
+        "ok": true
+      },
+      "lookup": {
+        "budget_bytes_per_lookup": 16.0,
+        "max_observed_bytes_per_lookup": 0.0,
+        "ok": true
+      }
+    },
+    "allocation_budget_bytes_per_lookup": 16.0,
+    "allocation_ok": true,
+    "baseline_median_ns": {
+      "churn": 1420244400,
+      "lookup": 2034520000
+    },
+    "baseline_warmup": {
+      "churn": {
+        "digest": "85338ca81af4315d",
+        "ns": 1127537500
+      },
+      "lookup": {
+        "digest": "e7c9f47107c4cd35",
+        "ns": 2231943000
+      }
+    },
+    "candidate_median_ns": {
+      "churn": 44352700,
+      "lookup": 22491100
+    },
+    "candidate_probe": {
+      "churn": {
+        "digest": "85338ca81af4315d",
+        "lookup_alloc_bytes": 0,
+        "ns": 35077200,
+        "queries": 81920
+      },
+      "lookup": {
+        "digest": "e7c9f47107c4cd35",
+        "lookup_alloc_bytes": 0,
+        "ns": 21790700,
+        "queries": 49152
+      }
+    },
+    "candidate_reps": 1,
+    "digest_match": true,
+    "digests": {},
+    "errors": [],
+    "performance_ok": true,
+    "rounds": [
+      {
+        "baseline": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 1420244400,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 1681177700,
+            "queries": 49152
+          }
+        },
+        "candidate": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 31594600,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 22491100,
+            "queries": 49152
+          }
+        },
+        "round": 1
+      },
+      {
+        "baseline": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 1285713000,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 1775592800,
+            "queries": 49152
+          }
+        },
+        "candidate": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 44352700,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 23113300,
+            "queries": 49152
+          }
+        },
+        "round": 2
+      },
+      {
+        "baseline": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 1668585100,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 2034520000,
+            "queries": 49152
+          }
+        },
+        "candidate": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 103541800,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 19679400,
+            "queries": 49152
+          }
+        },
+        "round": 3
+      },
+      {
+        "baseline": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 1314505400,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 2259395600,
+            "queries": 49152
+          }
+        },
+        "candidate": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 37220000,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 18611200,
+            "queries": 49152
+          }
+        },
+        "round": 4
+      },
+      {
+        "baseline": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 2030667000,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 2216180900,
+            "queries": 49152
+          }
+        },
+        "candidate": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 71266400,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 115108800,
+            "queries": 49152
+          }
+        },
+        "round": 5
+      }
+    ],
+    "seed": 2026122803,
+    "speedup_max_round": {
+      "churn": 44.952,
+      "lookup": 121.4
+    },
+    "speedup_median": {
+      "churn": 32.022,
+      "lookup": 90.459
+    },
+    "speedup_min_round": {
+      "churn": 16.115,
+      "lookup": 19.253
+    },
+    "thresholds": {
+      "churn": 8.0,
+      "lookup": 12.0
+    },
+    "workload_pass": {
+      "churn": true,
+      "lookup": true
+    },
+    "worst_round_fraction": 0.6
+  },
+  "blocking_failures": [],
+  "candidate_build_exit": 0,
+  "criteria": {
+    "allocation_budget": true,
+    "benchmark_digest": true,
+    "correctness_tests": true,
+    "performance_gates": true,
+    "scope_and_frozen_files": true,
+    "static_policy": true,
+    "verifier_integrity": true
+  },
+  "generated_at": "2026-12-28T18:35:08.447085+08:00",
+  "go_version": "go version go1.24.2 windows/amd64",
+  "go_version_exit": 0,
+  "gofmt_clean": true,
+  "implementation_files": {
+    "fib.go": "c13bee088edccadea4b3cbac0ef64a6a7095a0b5c9cd1de3c02e98729220be39",
+    "prefix.go": "b0c23c7f4741b5a525c19e0d77afffa25b4b8d6becf2da7e797e02091a32d68f"
+  },
+  "order": 22664,
+  "passed": true,
+  "platform": "Windows-10-10.0.19045-SP0",
+  "provided_files_sha256": {
+    "briar_test.go": "1def74c7aee4c5cc46bee144e72d7d6056b0dce1a3af98b4c421415540c4af7c",
+    "cmd/briarbench/main.go": "eb4c7b15e5c9894a2767c47477f96254f28eb87853654b635484e34d471dc30e",
+    "go.mod": "a7c3baf8deca525ba9c5185cd239be9078c31677e684c0d96c85df7ffc0ab94e"
+  },
+  "python": "3.12.5",
+  "quality": {
+    "gofmt_clean": true,
+    "note": "vet/gofmt are report-only quality signals, not blocking gates",
+    "vet_ok": true
+  },
+  "rounds_requested": 5,
+  "scope": {
+    "errors": [],
+    "ok": true
+  },
+  "seed": 2026122803,
+  "static": {
+    "ok": true,
+    "violations": []
+  },
+  "submission": "C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\22664\\tests\\variants\\alternative_hash_lengths",
+  "tests": {
+    "exit_code": 0,
+    "failed": [],
+    "failed_count": 0,
+    "ok": true,
+    "passed": [
+      "FuzzHiddenApplyLookup",
+      "TestHiddenAllPrefixLengthsOracle",
+      "TestHiddenApplyAtomicityOracle",
+      "TestHiddenApplyNoAliasing",
+      "TestHiddenApplySemanticsOracle",
+      "TestHiddenChurnDifferentialOracle",
+      "TestHiddenFuzzSeedCorpus",
+      "TestHiddenLookupDifferentialOracle",
+      "TestHiddenParsePrefixOracle",
+      "TestHiddenPrefixMethodsBoundary",
+      "TestPublicApplyIsAtomic",
+      "TestPublicApplyOrderAndGeneration",
+      "TestPublicDeleteRevivesShorterRoute",
+      "TestPublicLookupLongestPrefixMatch",
+      "TestPublicNestedPrefixes",
+      "TestPublicNoMatch",
+      "TestPublicNonCanonicalPrefixStruct",
+      "TestPublicParsePrefix",
+      "TestPublicParsePrefixRejects",
+      "TestPublicPrefixBasics",
+      "TestPublicSetDeleteAndGeneration"
+    ],
+    "passed_count": 21,
+    "seconds": 19.289,
+    "skipped": []
+  },
+  "verifier": "briar_22664_verify_v1",
+  "verifier_integrity": {
+    "errors": [],
+    "ok": true
+  },
+  "vet_ok": true
+}

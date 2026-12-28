@@ -1,0 +1,323 @@
+{
+  "_baseline_warmup_ok": true,
+  "baseline_build_exit": 0,
+  "benchmark": {
+    "aggregate_speedup": 85.285,
+    "aggregate_threshold": 10.0,
+    "allocation": {
+      "churn": {
+        "budget_bytes_per_lookup": 16.0,
+        "max_observed_bytes_per_lookup": 0.0,
+        "ok": true
+      },
+      "lookup": {
+        "budget_bytes_per_lookup": 16.0,
+        "max_observed_bytes_per_lookup": 0.0,
+        "ok": true
+      }
+    },
+    "allocation_budget_bytes_per_lookup": 16.0,
+    "allocation_ok": true,
+    "baseline_median_ns": {
+      "churn": 699652300,
+      "lookup": 1316706300
+    },
+    "baseline_warmup": {
+      "churn": {
+        "digest": "85338ca81af4315d",
+        "ns": 739832200
+      },
+      "lookup": {
+        "digest": "e7c9f47107c4cd35",
+        "ns": 1390029000
+      }
+    },
+    "candidate_median_ns": {
+      "churn": 11966200,
+      "lookup": 10584400
+    },
+    "candidate_probe": {
+      "churn": {
+        "digest": "85338ca81af4315d",
+        "lookup_alloc_bytes": 0,
+        "ns": 14105700,
+        "queries": 81920
+      },
+      "lookup": {
+        "digest": "e7c9f47107c4cd35",
+        "lookup_alloc_bytes": 0,
+        "ns": 11051300,
+        "queries": 49152
+      }
+    },
+    "candidate_reps": 1,
+    "digest_match": true,
+    "digests": {},
+    "errors": [],
+    "performance_ok": true,
+    "rounds": [
+      {
+        "baseline": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 678055900,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 1383495300,
+            "queries": 49152
+          }
+        },
+        "candidate": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 11966200,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 10152300,
+            "queries": 49152
+          }
+        },
+        "round": 1
+      },
+      {
+        "baseline": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 699652300,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 1380307300,
+            "queries": 49152
+          }
+        },
+        "candidate": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 16848600,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 10584400,
+            "queries": 49152
+          }
+        },
+        "round": 2
+      },
+      {
+        "baseline": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 697001600,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 1316706300,
+            "queries": 49152
+          }
+        },
+        "candidate": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 11256100,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 11016900,
+            "queries": 49152
+          }
+        },
+        "round": 3
+      },
+      {
+        "baseline": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 759597200,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 1190584600,
+            "queries": 49152
+          }
+        },
+        "candidate": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 11809300,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 10214900,
+            "queries": 49152
+          }
+        },
+        "round": 4
+      },
+      {
+        "baseline": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 851557700,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 1169335900,
+            "queries": 49152
+          }
+        },
+        "candidate": {
+          "churn": {
+            "digest": "85338ca81af4315d",
+            "lookup_alloc_bytes": 0,
+            "ns": 13469400,
+            "queries": 81920
+          },
+          "lookup": {
+            "digest": "e7c9f47107c4cd35",
+            "lookup_alloc_bytes": 0,
+            "ns": 12905300,
+            "queries": 49152
+          }
+        },
+        "round": 5
+      }
+    ],
+    "seed": 2026122803,
+    "speedup_max_round": {
+      "churn": 64.322,
+      "lookup": 136.274
+    },
+    "speedup_median": {
+      "churn": 58.469,
+      "lookup": 124.401
+    },
+    "speedup_min_round": {
+      "churn": 41.526,
+      "lookup": 90.609
+    },
+    "thresholds": {
+      "churn": 8.0,
+      "lookup": 12.0
+    },
+    "workload_pass": {
+      "churn": true,
+      "lookup": true
+    },
+    "worst_round_fraction": 0.6
+  },
+  "blocking_failures": [
+    "public or hidden oracle tests failed (exit=1, failed=['TestHiddenApplySemanticsOracle'])"
+  ],
+  "candidate_build_exit": 0,
+  "criteria": {
+    "allocation_budget": true,
+    "benchmark_digest": true,
+    "correctness_tests": false,
+    "performance_gates": true,
+    "scope_and_frozen_files": true,
+    "static_policy": true,
+    "verifier_integrity": true
+  },
+  "generated_at": "2026-12-28T18:36:57.861506+08:00",
+  "go_version": "go version go1.24.2 windows/amd64",
+  "go_version_exit": 0,
+  "gofmt_clean": true,
+  "implementation_files": {
+    "fib.go": "1b3f37af945df598194cead8a420b174a48e5b4e268e1a36efb3f369d78807bc",
+    "prefix.go": "b0c23c7f4741b5a525c19e0d77afffa25b4b8d6becf2da7e797e02091a32d68f"
+  },
+  "order": 22664,
+  "passed": false,
+  "platform": "Windows-10-10.0.19045-SP0",
+  "provided_files_sha256": {
+    "briar_test.go": "1def74c7aee4c5cc46bee144e72d7d6056b0dce1a3af98b4c421415540c4af7c",
+    "cmd/briarbench/main.go": "eb4c7b15e5c9894a2767c47477f96254f28eb87853654b635484e34d471dc30e",
+    "go.mod": "a7c3baf8deca525ba9c5185cd239be9078c31677e684c0d96c85df7ffc0ab94e"
+  },
+  "python": "3.12.5",
+  "quality": {
+    "gofmt_clean": true,
+    "note": "vet/gofmt are report-only quality signals, not blocking gates",
+    "vet_ok": true
+  },
+  "rounds_requested": 5,
+  "scope": {
+    "errors": [],
+    "ok": true
+  },
+  "seed": 2026122803,
+  "static": {
+    "ok": true,
+    "violations": []
+  },
+  "submission": "C:\\Users\\ZhangXu\\Documents\\deepseek-harness\\default-workspace\\b2_20261228_am\\22664\\tests\\variants\\fast_wrong_generation_net",
+  "tests": {
+    "exit_code": 1,
+    "failed": [
+      "TestHiddenApplySemanticsOracle"
+    ],
+    "failed_count": 1,
+    "ok": false,
+    "passed": [
+      "FuzzHiddenApplyLookup",
+      "TestHiddenAllPrefixLengthsOracle",
+      "TestHiddenApplyAtomicityOracle",
+      "TestHiddenApplyNoAliasing",
+      "TestHiddenChurnDifferentialOracle",
+      "TestHiddenFuzzSeedCorpus",
+      "TestHiddenLookupDifferentialOracle",
+      "TestHiddenParsePrefixOracle",
+      "TestHiddenPrefixMethodsBoundary",
+      "TestPublicApplyIsAtomic",
+      "TestPublicApplyOrderAndGeneration",
+      "TestPublicDeleteRevivesShorterRoute",
+      "TestPublicLookupLongestPrefixMatch",
+      "TestPublicNestedPrefixes",
+      "TestPublicNoMatch",
+      "TestPublicNonCanonicalPrefixStruct",
+      "TestPublicParsePrefix",
+      "TestPublicParsePrefixRejects",
+      "TestPublicPrefixBasics",
+      "TestPublicSetDeleteAndGeneration"
+    ],
+    "passed_count": 20,
+    "seconds": 3.989,
+    "skipped": []
+  },
+  "verifier": "briar_22664_verify_v1",
+  "verifier_integrity": {
+    "errors": [],
+    "ok": true
+  },
+  "vet_ok": true
+}

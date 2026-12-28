@@ -1,0 +1,9 @@
+﻿order 22664 briar verification: FAIL
+  tests=FAIL (20 passed, 1 failed)  scope=PASS  static=PASS  digest=PASS  alloc=PASS
+  lookup     speedup median= 124.40x min-round=  90.61x threshold=12.0x alloc=0.00B/lookup -> PASS
+  churn      speedup median=  58.47x min-round=  41.53x threshold=8.0x alloc=0.00B/lookup -> PASS
+  aggregate geomean=85.28x (threshold 10.0x)
+  blocking failures:
+    - public or hidden oracle tests failed (exit=1, failed=['TestHiddenApplySemanticsOracle'])
+  report: C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\22664\evidence\fast_wrong_generation_net_verify.json
+

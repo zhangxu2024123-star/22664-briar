@@ -1,0 +1,7 @@
+﻿order 22664 briar verification: PASS
+  tests=PASS (21 passed, 0 failed)  scope=PASS  static=PASS  digest=PASS  alloc=PASS
+  lookup     speedup median=  90.46x min-round=  19.25x threshold=12.0x alloc=0.00B/lookup -> PASS
+  churn      speedup median=  32.02x min-round=  16.11x threshold=8.0x alloc=0.00B/lookup -> PASS
+  aggregate geomean=53.82x (threshold 10.0x)
+  report: C:\Users\ZhangXu\Documents\deepseek-harness\default-workspace\b2_20261228_am\22664\evidence\alternative_correct_verify.json
+

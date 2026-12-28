@@ -1,0 +1,313 @@
+{
+  "counts": {
+    "external_model_trials": 0,
+    "failed": 3,
+    "passed": 2,
+    "total_verifier_runs": 5
+  },
+  "limitations": [
+    "No external model/GLM trial result exists yet for this order; the solver-only zip was handed to the lead for a real external trial.",
+    "Verifier was run natively on Windows 10 with Go 1.24.2 only; no Linux/VM/Docker run was performed.",
+    "Speedups are from one machine and vary with CPU/load (the 5-round reference run shows a noisy baseline); the verifier always re-measures the frozen baseline in the same session and compares paired rounds.",
+    "Internal variants (reference, alternative, partial, fast-wrong) were authored inside this package and are not independent model results."
+  ],
+  "note": "Internal local verifier runs; not external model trials.",
+  "official_command": "py -3 verifier/verify.py --submission <module-root> --rounds 5 --json <report.json> --log-dir <logs-dir>",
+  "order": 22664,
+  "runs": {
+    "alternative_correct": {
+      "aggregate_speedup": 53.821,
+      "allocation": {
+        "churn": {
+          "budget_bytes_per_lookup": 16.0,
+          "max_observed_bytes_per_lookup": 0.0,
+          "ok": true
+        },
+        "lookup": {
+          "budget_bytes_per_lookup": 16.0,
+          "max_observed_bytes_per_lookup": 0.0,
+          "ok": true
+        }
+      },
+      "baseline_median_ns": {
+        "churn": 1420244400,
+        "lookup": 2034520000
+      },
+      "blocking_failures": [],
+      "candidate_median_ns": {
+        "churn": 44352700,
+        "lookup": 22491100
+      },
+      "candidate_reps": 1,
+      "criteria": {
+        "allocation_budget": true,
+        "benchmark_digest": true,
+        "correctness_tests": true,
+        "performance_gates": true,
+        "scope_and_frozen_files": true,
+        "static_policy": true,
+        "verifier_integrity": true
+      },
+      "gofmt_clean": true,
+      "passed": true,
+      "report": "alternative_correct_verify.json",
+      "speedup_max_round": {
+        "churn": 44.952,
+        "lookup": 121.4
+      },
+      "speedup_median": {
+        "churn": 32.022,
+        "lookup": 90.459
+      },
+      "speedup_min_round": {
+        "churn": 16.115,
+        "lookup": 19.253
+      },
+      "tests_failed": [],
+      "tests_failed_count": 0,
+      "tests_passed_count": 21,
+      "verifier_integrity": {
+        "errors": [],
+        "ok": true
+      },
+      "vet_ok": true
+    },
+    "fast_wrong_generation_net": {
+      "aggregate_speedup": 85.285,
+      "allocation": {
+        "churn": {
+          "budget_bytes_per_lookup": 16.0,
+          "max_observed_bytes_per_lookup": 0.0,
+          "ok": true
+        },
+        "lookup": {
+          "budget_bytes_per_lookup": 16.0,
+          "max_observed_bytes_per_lookup": 0.0,
+          "ok": true
+        }
+      },
+      "baseline_median_ns": {
+        "churn": 699652300,
+        "lookup": 1316706300
+      },
+      "blocking_failures": [
+        "public or hidden oracle tests failed (exit=1, failed=['TestHiddenApplySemanticsOracle'])"
+      ],
+      "candidate_median_ns": {
+        "churn": 11966200,
+        "lookup": 10584400
+      },
+      "candidate_reps": 1,
+      "criteria": {
+        "allocation_budget": true,
+        "benchmark_digest": true,
+        "correctness_tests": false,
+        "performance_gates": true,
+        "scope_and_frozen_files": true,
+        "static_policy": true,
+        "verifier_integrity": true
+      },
+      "gofmt_clean": true,
+      "passed": false,
+      "report": "fast_wrong_generation_net_verify.json",
+      "speedup_max_round": {
+        "churn": 64.322,
+        "lookup": 136.274
+      },
+      "speedup_median": {
+        "churn": 58.469,
+        "lookup": 124.401
+      },
+      "speedup_min_round": {
+        "churn": 41.526,
+        "lookup": 90.609
+      },
+      "tests_failed": [
+        "TestHiddenApplySemanticsOracle"
+      ],
+      "tests_failed_count": 1,
+      "tests_passed_count": 20,
+      "verifier_integrity": {
+        "errors": [],
+        "ok": true
+      },
+      "vet_ok": true
+    },
+    "partial_length_buckets": {
+      "aggregate_speedup": 7.298,
+      "allocation": {
+        "churn": {
+          "budget_bytes_per_lookup": 16.0,
+          "max_observed_bytes_per_lookup": 0.0,
+          "ok": true
+        },
+        "lookup": {
+          "budget_bytes_per_lookup": 16.0,
+          "max_observed_bytes_per_lookup": 0.0,
+          "ok": true
+        }
+      },
+      "baseline_median_ns": {
+        "churn": 1021244000,
+        "lookup": 1497388400
+      },
+      "blocking_failures": [
+        "performance gates failed: lookup speedup 6.67x < 12.0x (or worst round below 7.2x); churn speedup 7.98x < 8.0x (or worst round below 4.8x); aggregate geomean 7.30x < 10.0x"
+      ],
+      "candidate_median_ns": {
+        "churn": 127950100,
+        "lookup": 224402500
+      },
+      "candidate_reps": 1,
+      "criteria": {
+        "allocation_budget": true,
+        "benchmark_digest": true,
+        "correctness_tests": true,
+        "performance_gates": false,
+        "scope_and_frozen_files": true,
+        "static_policy": true,
+        "verifier_integrity": true
+      },
+      "gofmt_clean": true,
+      "passed": false,
+      "report": "partial_length_buckets_verify.json",
+      "speedup_max_round": {
+        "churn": 8.126,
+        "lookup": 7.318
+      },
+      "speedup_median": {
+        "churn": 7.982,
+        "lookup": 6.673
+      },
+      "speedup_min_round": {
+        "churn": 4.767,
+        "lookup": 4.929
+      },
+      "tests_failed": [],
+      "tests_failed_count": 0,
+      "tests_passed_count": 21,
+      "verifier_integrity": {
+        "errors": [],
+        "ok": true
+      },
+      "vet_ok": true
+    },
+    "reference": {
+      "aggregate_speedup": 229.298,
+      "allocation": {
+        "churn": {
+          "budget_bytes_per_lookup": 16.0,
+          "max_observed_bytes_per_lookup": 0.0,
+          "ok": true
+        },
+        "lookup": {
+          "budget_bytes_per_lookup": 16.0,
+          "max_observed_bytes_per_lookup": 0.0,
+          "ok": true
+        }
+      },
+      "baseline_median_ns": {
+        "churn": 2000036800,
+        "lookup": 3627094800
+      },
+      "blocking_failures": [],
+      "candidate_median_ns": {
+        "churn": 11528500,
+        "lookup": 11968100
+      },
+      "candidate_reps": 1,
+      "criteria": {
+        "allocation_budget": true,
+        "benchmark_digest": true,
+        "correctness_tests": true,
+        "performance_gates": true,
+        "scope_and_frozen_files": true,
+        "static_policy": true,
+        "verifier_integrity": true
+      },
+      "gofmt_clean": true,
+      "passed": true,
+      "report": "reference_verify.json",
+      "speedup_max_round": {
+        "churn": 314.497,
+        "lookup": 353.956
+      },
+      "speedup_median": {
+        "churn": 173.486,
+        "lookup": 303.064
+      },
+      "speedup_min_round": {
+        "churn": 63.142,
+        "lookup": 127.252
+      },
+      "tests_failed": [],
+      "tests_failed_count": 0,
+      "tests_passed_count": 21,
+      "verifier_integrity": {
+        "errors": [],
+        "ok": true
+      },
+      "vet_ok": true
+    },
+    "starter": {
+      "aggregate_speedup": 1.184,
+      "allocation": {
+        "churn": {
+          "budget_bytes_per_lookup": 16.0,
+          "max_observed_bytes_per_lookup": 0.0,
+          "ok": true
+        },
+        "lookup": {
+          "budget_bytes_per_lookup": 16.0,
+          "max_observed_bytes_per_lookup": 0.0,
+          "ok": true
+        }
+      },
+      "baseline_median_ns": {
+        "churn": 1775487900,
+        "lookup": 3066404700
+      },
+      "blocking_failures": [
+        "performance gates failed: lookup speedup 1.22x < 12.0x (or worst round below 7.2x); churn speedup 1.15x < 8.0x (or worst round below 4.8x); aggregate geomean 1.18x < 10.0x"
+      ],
+      "candidate_median_ns": {
+        "churn": 1547447200,
+        "lookup": 2509613400
+      },
+      "candidate_reps": 1,
+      "criteria": {
+        "allocation_budget": true,
+        "benchmark_digest": true,
+        "correctness_tests": true,
+        "performance_gates": false,
+        "scope_and_frozen_files": true,
+        "static_policy": true,
+        "verifier_integrity": true
+      },
+      "gofmt_clean": true,
+      "passed": false,
+      "report": "starter_verify.json",
+      "speedup_max_round": {
+        "churn": 2.021,
+        "lookup": 2.051
+      },
+      "speedup_median": {
+        "churn": 1.147,
+        "lookup": 1.222
+      },
+      "speedup_min_round": {
+        "churn": 0.509,
+        "lookup": 0.832
+      },
+      "tests_failed": [],
+      "tests_failed_count": 0,
+      "tests_passed_count": 21,
+      "verifier_integrity": {
+        "errors": [],
+        "ok": true
+      },
+      "vet_ok": true
+    }
+  },
+  "schema": 1
+}

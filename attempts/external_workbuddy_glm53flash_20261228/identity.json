@@ -1,0 +1,29 @@
+{
+  "source": "WorkBuddy desktop local session DB ~/.workbuddy/workbuddy.db, read-only query",
+  "session": {
+    "id": "0318aee0-e65c-4cef-abf8-4144a9e3bae5",
+    "cwd": "C:/Users/ZhangXu/WorkBuddy/2026-12-28-19-41-10",
+    "title": "22664",
+    "status": "completed",
+    "mode": "craft",
+    "model": "glm-5.3-flash",
+    "thought_level": "high",
+    "created_at": 1798458070450,
+    "updated_at": 1798460552614,
+    "permission_mode": "fullAccess",
+    "transport": "local",
+    "deleted_at": null
+  },
+  "transcript_path": "C:\\Users\\ZhangXu\\.workbuddy\\projects\\C-Users-ZhangXu-WorkBuddy-2026-12-28-19-41-10\\0318aee0-e65c-4cef-abf8-4144a9e3bae5.jsonl",
+  "transcript_bytes": 706351,
+  "transcript_lines": 159,
+  "transcript_sha256": "7bbe52d9b2b5f46bee0b48ce48f3d6a9c736bee858a47cf5720ca4d6d5aac360",
+  "returned": {
+    "source": "Z:/B6_glm_returns/22664/briar",
+    "zip": "22664_briar_glm_solved.zip",
+    "zip_sha256": "745dd6213a3b83c66345cf9167b794ec6489f092fbf7447f1946cb0c83fe2e1c",
+    "note": "22592 no original solved zip supplied; exact returned workspace archived and repacked by main agent only for archival convenience"
+  },
+  "identity_caveat": "Model string/model id from local WorkBuddy session metadata and transcript user-facing labels; not upstream vendor API signature.",
+  "official_score_summary": "PASS"
+}
